@@ -1,0 +1,3 @@
+- To activate an environment `conda activate <env name>`
+- To know what environments are present in the system `conda env list`
+- 
