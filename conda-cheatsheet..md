@@ -1,3 +1,5 @@
 - To activate an environment `conda activate <env name>`
 - To know what environments are present in the system `conda env list`
-- 
+- `conda install jupyter` to install Jupiter notebooks.
+- Go to the folder, `conda activate hackerrank`
+- Next type, `jupyter notebook`.
