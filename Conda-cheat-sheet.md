@@ -1,3 +1,0 @@
-- `conda install jupyter` to install Jupiter notebooks.
-- Go to the folder, `conda activate hackerrank`
-- Next type, `jupyter notebook`.
