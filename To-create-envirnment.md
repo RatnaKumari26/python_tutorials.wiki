@@ -1,0 +1,9 @@
+- Download file [link](https://repo.anaconda.com/miniconda/Miniconda3-py39_4.10.3-MacOSX-x86_64.sh)
+- Go to terminal and do `bash Miniconda3-py39_4.10.3-MacOSX-x86_64.sh`. It will ask for a set of questions, answer them as appropriate. 
+- To create an environment `conda create -n hackerrank python=3.8`
+- To activate that environment `conda activate hackerrank`
+- To check for python version `python -V`, to locate where the python is installed `which python`
+- To deactivate environment `conda deactivate`
+- To delete the environment `conda remove --name hackerrank --all`
+- To install packages inside conda enviroment do `pip install <package name>` or `conda install <package name>`
+- To check the size of enviroment, go to that folder and then type `du -sch *`.
