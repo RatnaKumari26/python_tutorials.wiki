@@ -1,3 +1,4 @@
+- `import numpy as np`
 - Numpy is a Numerical python library.
 - We can print an image, for example.
 ```python
