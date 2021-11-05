@@ -1,0 +1,6 @@
+- `git clone https://github.com/RatnaKumari26/python_tutorials.git` 
+- create a branch using `git branch <branch_name>`.
+- to checkout to a branch do `git checkout <branch_name>`.
+- to check in which branch you are. `git branch`
+- Add `.gitignore` file for every repo. 
+- `git status` will show u the modified files and newly added files. 
