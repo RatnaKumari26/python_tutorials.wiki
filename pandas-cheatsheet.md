@@ -4,5 +4,7 @@
 - Here we call datatypes as `dtype`.
 - `iloc` is row indicates row index.
 - `loc` is columns indicates column index.
-- While to transpose the data use `T`.
+- While transposing the data use `T`.
 - To delete a row use `drop` or `del`.
+- Add columns using `rename`.
+- `dropna` will remove all the rows which has `NaN` values. 
