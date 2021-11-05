@@ -1,1 +1,8 @@
 - `import pandas as pd`
+- We can store our data in `Series` and `DataFrame`.
+- none is an object known as `nan`.
+- Here we call datatypes as `dtype`.
+- `iloc` is row indicates row index.
+- `loc` is columns indicates column index.
+- While to transpose the data use `T`.
+- To delete a row use `drop` or `del`.
