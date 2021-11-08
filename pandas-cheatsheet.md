@@ -2,9 +2,14 @@
 import pandas as pd
 ```
 - Read the data using `pd.read_csv`
-- We can store our data in `Series` and `DataFrame`.
+```python
+df = pd.read_csv("file.csv")
+print(df.shape)
+> [out]
+```
+- We can store our data in `Series` or `DataFrame`.
 - none is an object known as `nan`.
-- Here we call datatypes as `dtype`.
+- to understand the type of a column use `dtype`.
 - `iloc` is row indicates row index.
 - `loc` is columns indicates column index.
 - While transposing the data use `T`.
