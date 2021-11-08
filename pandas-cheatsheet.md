@@ -8,3 +8,10 @@
 - To delete a row use `drop` or `del`.
 - Add columns using `rename`.
 - `dropna` will remove all the rows which has `NaN` values. 
+- Also, We can set column as index we want then `reset_index`.
+- To know the value unique use `column.unique`.
+- To check the missing values,through `isnull` boolean.
+- After using `dropna` to fill nan values use `fillna`.
+- `replace` is used fill the value which we want ,Also we can replace using `to_replace` and `value`.
+- Using `merge` we can add dataframes.
+- 
