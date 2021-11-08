@@ -1,4 +1,7 @@
-- `import pandas as pd`
+```python 
+import pandas as pd
+```
+- Read the data using `pd.read_csv`
 - We can store our data in `Series` and `DataFrame`.
 - none is an object known as `nan`.
 - Here we call datatypes as `dtype`.
